@@ -68,7 +68,7 @@ including edge cases: empty and large files, same-size edits, odd filenames.
 - Checks run on demand, not in real time. New files in a folder are not reported.
 - Renamed or moved files show as MISSING.
 
-## Exercises
+## Future improvements
 1. Protect each record with an HMAC (`hmac` module) and a key kept elsewhere.
 2. Report NEW files inside monitored folders.
 3. Export a verification report to CSV.
